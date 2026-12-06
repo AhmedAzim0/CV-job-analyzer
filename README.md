@@ -8,7 +8,7 @@ Most people send CVs, portfolios, project descriptions, or technical profiles wi
 
 how well they match a job,
 
-what skills are missing,
+-what skills are missing,
 
 or why they keep getting rejected.
 
